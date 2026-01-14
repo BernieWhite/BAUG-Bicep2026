@@ -1,0 +1,13 @@
+{
+  "experimentalFeaturesEnabled": {
+    "localDeploy": true,
+    "userDefinedConstraints": true,
+    "resourceTypedParamsAndOutputs": true
+  },
+  "cloud": {
+    "currentProfile": "AzureCloud"
+  },
+  "extensions": {
+    "local": "br:acrcnregprodeus001.azurecr.io/extensions/local:0.1.3"
+  }
+}
